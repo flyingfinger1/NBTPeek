@@ -34,7 +34,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: build/libs/!(*-sources).jar
           loaders: fabric
-          game-versions: "26.3"
+          game-versions: "26.4"
           version-type: release
           java: "25"
           dependencies: |

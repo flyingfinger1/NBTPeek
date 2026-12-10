@@ -1,6 +1,6 @@
 plugins {
 	// Minecraft 26.1+ is unobfuscated: the non-remapping Loom plugin, no mappings.
-	id 'net.fabricmc.fabric-loom' version '1.17.12'
+	id 'net.fabricmc.fabric-loom' version '1.20.1'
 	id 'maven-publish'
 }
 

@@ -21,11 +21,11 @@ This is an **original, clean implementation** (not derived from any other mod's 
 | Show / toggle NBT (for the key-based triggers) | unbound |
 
 ## Requirements
-- Minecraft **26.3**, **Fabric Loader** + **Fabric API**, **Java 25**.
+- Minecraft **26.4**, **Fabric Loader** + **Fabric API**, **Java 25**.
 - *Mod Menu* is optional (only for the config screen); *Cloth Config* is bundled.
 
 ## Building
-`./gradlew build` (JDK 25) → `build/libs/nbtpeek-mc26.3-<version>.jar`.
+`./gradlew build` (JDK 25) → `build/libs/nbtpeek-mc26.4-<version>.jar`.
 
 ## License
 MIT — see [`LICENSE`](LICENSE).
